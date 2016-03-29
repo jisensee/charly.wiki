@@ -16,6 +16,7 @@ _ | `A<item>` | Duplicates the top item | `["abc", 23] -> ["abc", 23, 23]`
 ~ | `B<item> A<item>` | Swaps the top two items. | `["abc", 23, "def"] -> ["abc", "def", 23]`
 $ | `A<int>` | Copies the item with the index A to the top of the stack. The item on the bottom has the index 0. | `1$ ["abc", 23] -> ["abc", 23, "abc"]`
 # |  | Clears the stack | `["abc", 23] -> []`
+: |  | Reverses the stack | `["abc", 1, 3] -> [3, 1, "abc"]`
 
 ###String commands
 
