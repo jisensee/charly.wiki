@@ -9,4 +9,4 @@ An IPOS program consists of several commands. A command can either be a literal 
 IPOS only knows integer and string literals. An integer literal consists of the digits `0-9` without whitespaces between them. To push multiple interger literals in a row, seperate them by whitespaces. A string literal consists of a pair of double quotes `"`. Everything between them is pushed as a string literal on top of the stack. If the closing quote is missing, then everything after the first quote goes into the string. A single quote `'` can be used to push a one-character string to the stack.
 
 ##Commands
-Everything that is not a literal is a command. Each of those manipulates the stack in a certain way. Usually those pop the needed operands from the top of the stack and push the result. You can find a list of all commands here.
+Everything that is not a literal is a command. Each of those manipulates the stack in a certain way. Usually those pop the needed operands from the top of the stack and push the result. A list of all commands can be found [[here|Commands]].
