@@ -1,12 +1,12 @@
-## Terminology
+### Terminology
 A refers to the item on top of the stack, B to the next one, etc. Every command has always a fixed arity, but might accept different combinations of types.
-## Types
+### Types
 IPOS know the following types:
 * <str> String
 * <int> Integer
 * <item> Either string or integer
 
-## Stack manipulation
+### Stack manipulation
 
 Command | Arguments | Description | Example
 --- | --- | --- | ---
