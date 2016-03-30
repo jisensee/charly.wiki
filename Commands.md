@@ -11,13 +11,13 @@ IPOS knows the following types:
 
 Command | Arguments | Description | Example
 :-----: | :-------- | :---------- | :---
-_ | `A<item>` | Duplicates the top item | `["abc", 23] -> ["abc", 23, 23]`
-; | `A<item>` | Discards the top item | `["abc", 23] -> ["abc"]`
-@ | `C<item> B<item> A<item>` | Pushes the 3rd item to the top and shifts the other two down | `["abc", 23, "def", "ghi"] -> ["abc", "def", "ghi", 23]`
-/ | `B<item> A<item>` | Swaps the top two items. | `["abc", 23, "def"] -> ["abc", "def", 23]`
-$ | `A<int>` | Copies the item with the index A to the top of the stack. The item on the bottom has the index 0. | `1$ ["abc", 23] -> ["abc", 23, "abc"]`
-# |  | Clears the stack | `["abc", 23] -> []`
-: |  | Reverses the stack | `["abc", 1, 3] -> [3, 1, "abc"]`
+`_` | `A<item>` | Duplicates the top item | `["abc", 23] -> ["abc", 23, 23]`
+`;` | `A<item>` | Discards the top item | `["abc", 23] -> ["abc"]`
+`@` | `C<item> B<item> A<item>` | Pushes the 3rd item to the top and shifts the other two down | `["abc", 23, "def", "ghi"] -> ["abc", "def", "ghi", 23]`
+`/` | `B<item> A<item>` | Swaps the top two items. | `["abc", 23, "def"] -> ["abc", "def", 23]`
+`$` | `A<int>` | Copies the item with the index A to the top of the stack. The item on the bottom has the index 0. | `1$ ["abc", 23] -> ["abc", 23, "abc"]`
+`#` |  | Clears the stack | `["abc", 23] -> []`
+`:` |  | Reverses the stack | `["abc", 1, 3] -> [3, 1, "abc"]`
 
 ###String processing
 
@@ -31,6 +31,9 @@ Command | Arguments | Result | Description | Implemented
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
+`j` | `A<str>` | `<str> | Joins the stack bottom to top on A. | :x:
+`-` | `B<str> A<str>` | `<str>` | Remove all characters in A from B. | :x:
+    | `B<str> A<int>` | `<str>` | Remove every `A`th character from B | :x:
 
 ### Functional programming
 
