@@ -20,9 +20,12 @@ $ | `A<int>` | Copies the item with the index A to the top of the stack. The ite
 
 ###String commands
 
-Command | Arguments | Description | Implemented
-:---: | --- | :---: | :---:
-r | `A<str>` | Reverses the string | :white_check_mark: 
-s | `B<str> A<str>` | Strips leading and trailing `Bs` from `A`| :white_check_mark: 
-  | `B<str> A<int>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
-p | `A<int>` | Convert Integer to String | :x:
+Command | Arguments | Result | Description | Implemented
+:-----: | --------- | ------ | ----------- | :---:
+r | `A<str>` | `<str>` | Reverses the string | :white_check_mark: 
+s | `B<str> A<str>` | `<str>` | Strips leading and trailing `Bs` from `A`| :white_check_mark: 
+  | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
+p | `A<int>` | `<str>` | Convert Integer to String | :x:
+  | `A<str>` | `<int>` | Convert String to Integer, removes every non-digit character in A first. | :x:
+b | `B<int> A<int>` | `<str>` | Convert A to base B. | :x:
+b | `B<str> A<int>` | `<int>` | Convert B to decimal from base A | :x:
