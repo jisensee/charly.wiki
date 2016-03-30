@@ -6,7 +6,7 @@ IPOS knows the following types:
 * `<int>  -> ` Integer
 * `<item> -> ` Either string or integer
 
-### Stack commands
+### Stack manipulation
 
 Command | Arguments | Description | Example
 :---: | :--- | :---: | :---
@@ -18,7 +18,7 @@ $ | `A<int>` | Copies the item with the index A to the top of the stack. The ite
 # |  | Clears the stack | `["abc", 23] -> []`
 : |  | Reverses the stack | `["abc", 1, 3] -> [3, 1, "abc"]`
 
-###String commands
+###String processing
 
 Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
@@ -28,4 +28,5 @@ s | `B<str> A<str>` | `<str>` | Strips leading and trailing `Bs` from `A`| :whit
 p | `A<int>` | `<str>` | Convert Integer to String | :x:
   | `A<str>` | `<int>` | Convert String to Integer, removes every non-digit character in A first. | :x:
 b | `B<int> A<int>` | `<str>` | Convert A to base B. | :x:
-b | `B<str> A<int>` | `<int>` | Convert B to decimal from base A | :x:
+  | `B<str> A<int>` | `<int>` | Convert B to decimal from base A | :x:
+  | `B<str> A<str>` | `<int>` | Convert B to decimal from base A while A gets parsed to an Integer, using the same process as in `p`.
