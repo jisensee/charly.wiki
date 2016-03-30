@@ -10,7 +10,7 @@ IPOS knows the following types:
 ### Stack manipulation
 
 Command | Arguments | Description | Example
-:---: | :--- | :---: | :---
+:-----: | :-------- | :---------- | :---
 _ | `A<item>` | Duplicates the top item | `["abc", 23] -> ["abc", 23, 23]`
 ; | `A<item>` |Discards the top item | `["abc", 23] -> ["abc"]`
 @ | `C<item> B<item> A<item>` | Push the 3rd item to the top and shift the other two down | `["abc", 23, "def", "ghi"] -> ["abc", "def", "ghi", 23]`
