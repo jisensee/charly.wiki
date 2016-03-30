@@ -31,14 +31,15 @@ Command | Arguments | Result | Description | Implemented
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
-`j` | `A<str>` | `<str> | Joins the stack bottom to top on A. | :x:
-`-` | `B<str> A<str>` | `<str>` | Remove all characters in A from B. | :x:
-    | `B<str> A<int>` | `<str>` | Remove every `A`th character from B | :x:
+`j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
+`-` | `B<str> A<str>` | `<str>` | Remove all characters in `A` from `B`. | :x:
+    | `B<str> A<int>` | `<str>` | Remove every `A`th character from `B`. | :x:
 
 ### Functional programming
 
 Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
+`=` | `B<item> A<str>` | `<item>` | Assign `B` to a variable named `A`. Leaves `A` on the stack. `A` can only be one character long. | :white_check_mark:
 `{` | `A<str>` | `<cmd>` | Converts `A` to a set of commands | :white_check_mark: 
 `}` | `A<cmd>` | | Executes `A` using and manipulating the current stack. | :white_check_mark: 
 `~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. | :white_check_mark: 
