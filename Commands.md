@@ -4,7 +4,8 @@
 IPOS knows the following types:
 * `<str>  -> ` String
 * `<int>  -> ` Integer
-* `<item> -> ` Either string or integer
+* `<cmd>  -> ` Commands
+* `<item> -> ` Either string, integer or commands
 
 ### Stack manipulation
 
@@ -22,11 +23,21 @@ $ | `A<int>` | Copies the item with the index A to the top of the stack. The ite
 
 Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
-r | `A<str>` | `<str>` | Reverses the string | :white_check_mark: 
-s | `B<str> A<str>` | `<str>` | Strips leading and trailing `Bs` from `A`| :white_check_mark: 
-  | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
-p | `A<int>` | `<str>` | Convert Integer to String | :x:
-  | `A<str>` | `<int>` | Convert String to Integer, removes every non-digit character in A first. | :x:
-b | `B<int> A<int>` | `<str>` | Convert A to base B. | :x:
-  | `B<str> A<int>` | `<int>` | Convert B to decimal from base A | :x:
-  | `B<str> A<str>` | `<int>` | Convert B to decimal from base A while A gets parsed to an Integer, using the same process as in `p`. | :x:
+`r` | `A<str>` | `<str>` | Reverses the string | :white_check_mark: 
+`s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `B`s from `A`| :white_check_mark: 
+    | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
+`p` | `A<int>` | `<str>` | Convert Integer to String | :x:
+    | `A<str>` | `<int>` | Convert String to Integer, removes every non-digit character in A first. | :x:
+`b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
+    | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
+    | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
+
+### Functional programming
+
+Command | Arguments | Result | Description | Implemented
+:-----: | --------- | ------ | ----------- | :---:
+`{` | `A<str>` | `<cmd>` | Converts `A` to a set of commands | :white_check_mark: 
+`}` | `A<cmd>` | | Executes `A` using and manipulating the current stack. | :white_check_mark: 
+`~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. | :x:
+`%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result on `C`. | :x:
+`?` | `C<str> B<str> A<cmd>` | `<str>` | Same as `%` but only applies `A` with a 50% chance. | :x:
