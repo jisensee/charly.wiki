@@ -39,5 +39,5 @@ Command | Arguments | Result | Description | Implemented
 `{` | `A<str>` | `<cmd>` | Converts `A` to a set of commands | :white_check_mark: 
 `}` | `A<cmd>` | | Executes `A` using and manipulating the current stack. | :white_check_mark: 
 `~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. | :white_check_mark: 
-`%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result on `C`. | :white_check_mark: 
+`%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result on `B`. | :white_check_mark: 
 `?` | `C<str> B<str> A<cmd>` | `<str>` | Same as `%` but only applies `A` with a 50% chance. | :white_check_mark: 
