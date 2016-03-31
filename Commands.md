@@ -22,8 +22,8 @@ Command | Arguments | Description | Example
 
 Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
-`A` | `B<str> A<str>` | `<str>` | Splits `B` on `A`, sorts all parts in ascending order and joins the result back on `B`. | :white_check_mark: :
-`a` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. The mapping string is obtained by joining the stack bottom to top. Same stack behaivior as in `~`. If no digit is found in this string, it's length is used as key. The sorted parts get joined back on `B`. | :white_check_mark: :
+`A` | `B<str> A<str>` | `<str>` | Splits `B` on `A`, sorts all parts in ascending order and joins the result back on `B`. | :white_check_mark: 
+`a` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. The mapping string is obtained by joining the stack bottom to top. Same stack behaivior as in `~`. If no digit is found in this string, it's length is used as key. The sorted parts get joined back on `B`. | :white_check_mark: 
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
