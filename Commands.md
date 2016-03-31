@@ -25,8 +25,11 @@ Command | Arguments | Result | Description | Implemented
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
+`c` | `B<str> A<str>` | `<int>` | Count the occurences of `A` in `B`. | :x:
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
 `e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*` get removed before. | :white_check_mark:
+`i` | `C<str> B<str> A<int>` | `<str>` | Insert `B` into `C` at index `A`. | :x: 
+    | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B´th character in `C` | :x:
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
     | `A<int>` | `<str>` | Joins the top `A` non-Command stack items bottom to top into one string | :x:
 `k` | `A<str>` | `<str`> | Swaps the case of every character in `A`. | :white_check_mark: 
@@ -60,5 +63,5 @@ Command | Arguments | Result | Description | Implemented
 `?` | `C<str> B<str> A<cmd>` | `<str>` | Same as `%` but only applies `A` with a 50% chance. | :white_check_mark: 
 `a` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. The mapping string is obtained by joining the stack bottom to top. Same stack behaivior as in `~`. If no digit is found in this string, it's length is used as key. The sorted parts get joined back on `B`. | :white_check_mark: 
 `d` | `C<str> B<str> A<cmd>` | `<str>` | Same as `a` but sorts descending | :white_check_mark:
-`F` | `B<str> A<cmd>` | Applies `A` to every character of `B` and removes characters that get mapped to an empty string. | :x:
+`F` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character of `B` and removes characters that get mapped to an empty string. | :x:
 `f` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every substring, removes substrings which get mapped to an empty string and joins the remaining substring back on `B`. | :x:
