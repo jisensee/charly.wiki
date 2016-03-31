@@ -47,8 +47,8 @@ Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
 `=` | `B<item> A<str>` | `<item>` | Assigns `B` to a variable named `A`. Leaves `A` on the stack. `A` can only be one character long. | :white_check_mark:
 `#` | `A<cmd>` | | Executes `A` using and manipulating the current stack. | :white_check_mark: 
-`~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. Every application gets executed with it's own stack which only contains the current character. | :white_check_mark: 
-`%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result on `B`. Same stack behaiviour as in `~`. | :white_check_mark: 
+`~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. Every application gets executed with it's own stack which only contains the current character at the start. The mapped value is the resulting stack joined form bottom to top. | :white_check_mark: 
+`%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result back on `B`. Same stack behaiviour as in `~`. | :white_check_mark: 
 `?` | `C<str> B<str> A<cmd>` | `<str>` | Same as `%` but only applies `A` with a 50% chance. Same stack behaiviour as in `~`. | :white_check_mark: 
-`O` | `A<str>` | `<str>` | Sort `A` in ascending order. | :x:
-`o` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. If no digit is found in this string, it's length is used as key. The sorted parts get joined on `B`. | :x:
+`O` | `B<str> A<str>` | `<str>` | Splits `B` on `A`, sorts all parts in ascending order and joins the result back on `B`. | :x:
+`o` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. The mapping string is obtained by joining the stack bottom to top. Same stack behaivior as in `~`. If no digit is found in this string, it's length is used as key. The sorted parts get joined back on `B`. | :x:
