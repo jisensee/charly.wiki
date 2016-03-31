@@ -18,4 +18,4 @@ The interpreter works as follows:
 4. Repeat step 2 until the end of the program is reached.
 5. Convert all stack contents to strings, concatenate them from bottom to top and print the resulting string.
 
-Continue with [[the stack||The Stack]]!
+Continue with [[the stack||The Stack]]
