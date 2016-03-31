@@ -15,7 +15,7 @@ Command | Arguments | Description | Example
 `;` | `A<item>` | Discards the top item | `["abc", 23] -> ["abc"]`
 `@` | `C<item> B<item> A<item>` | Pushes the 3rd item to the top and shifts the other two down | `["abc", 23, "def", "ghi"] -> ["abc", "def", "ghi", 23]`
 `/` | `B<item> A<item>` | Swaps the top two items. | `["abc", 23, "def"] -> ["abc", "def", 23]`
-`$` | `A<int>` | Copies the item with the index A to the top of the stack. The item on the bottom has the index 0. | `1$ ["abc", 23] -> ["abc", 23, "abc"]`
+`$` | `A<int>` | Copies the item with the index A to the top of the stack. The item on the bottom has the index 0. Uses modular indexing. | `1$ ["abc", 23] -> ["abc", 23, "abc"]`
 
 ###String processing
 
@@ -42,7 +42,7 @@ Command | Arguments | Result | Description | Implemented
 `-` | `B<str> A<str>` | `<str>` | Removes all characters in `A` from `B`. | :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :white_check_mark::
 `*` | `B<str> A<int>` | `<str>` | Repeats every character in `B` `A` times. | :white_check_mark: 
-`:` | `C<str> B<int> A<int>` | `<str>` | Slice, C[B:A] in Python | :white_check_mark: 
+`:` | `C<str> B<int> A<int>` | `<str>` | Slice, C[B : A] in Python. Uses modular indexing. | :white_check_mark: 
 
 ### Functional programming
 
