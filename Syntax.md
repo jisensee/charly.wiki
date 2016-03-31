@@ -1,4 +1,4 @@
-There are 6 syntax elements in IPOS:
+There are 7 syntax elements in IPOS:
 * Integer literals using the digits `0-9`. To push multiple Integer literals in a row seperate them with whitespaces.
 * String literals wrapped in double quotes `"`. A closing quote is not necessary if it would be the last character of the program.
 * Single character string literals, started with an apostrophe `'`. Only the following character gets pushed as a string literal.
