@@ -1,3 +1,9 @@
-[[Tutorial|Tutorial]]
-
-[[The Basics|The Basics]]
+* [[Documentation|Documentation]]
+ * [[Syntax|Syntax]]
+ * [[Variables|Variables]]
+ * [[Commands|Commands]]
+* [[Tutorial|Tutorial]]
+ * [[The Basics|The Basics]]
+ * [[The Stack|The Stack]]
+ * [[Using simple commands|Using simple commands]]
+ * [[Functional programming|Functional programming]]
