@@ -51,4 +51,4 @@ Command | Arguments | Result | Description | Implemented
 `%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result on `B`. Same stack behaiviour as in `~`. | :white_check_mark: 
 `?` | `C<str> B<str> A<cmd>` | `<str>` | Same as `%` but only applies `A` with a 50% chance. Same stack behaiviour as in `~`. | :white_check_mark: 
 `O` | `A<str>` | `<str>` | Sort `A` in ascending order. | :x:
-`o` | `A<str> B<str> C<cmd>` | `<str>` | Split `A` on `B` and sort the parts ascending with the key calculated by `B`. `B` maps each part into one string which gets converted into an integer, removing non-digit characters before. If no digit is found in this string, it's length is used as key. The sorted parts get joined on `B`. | :x:
+`o` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. If no digit is found in this string, it's length is used as key. The sorted parts get joined on `B`. | :x:
