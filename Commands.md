@@ -4,8 +4,8 @@
 IPOS knows the following types:
 * `<str>  -> ` String
 * `<int>  -> ` Integer
-* `<cmd>  -> ` Commands
-* `<item> -> ` Either string, integer or commands
+* `<cmd>  -> ` Command
+* `<item> -> ` Either string, integer or command
 
 ### Stack manipulation
 
