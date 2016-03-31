@@ -16,7 +16,6 @@ Command | Arguments | Description | Example
 `@` | `C<item> B<item> A<item>` | Pushes the 3rd item to the top and shifts the other two down | `["abc", 23, "def", "ghi"] -> ["abc", "def", "ghi", 23]`
 `/` | `B<item> A<item>` | Swaps the top two items. | `["abc", 23, "def"] -> ["abc", "def", 23]`
 `$` | `A<int>` | Copies the item with the index A to the top of the stack. The item on the bottom has the index 0. | `1$ ["abc", 23] -> ["abc", 23, "abc"]`
-`#` |  | Clears the stack | `["abc", 23] -> []`
 `:` |  | Reverses the stack | `["abc", 1, 3] -> [3, 1, "abc"]`
 
 ###String processing
@@ -42,15 +41,12 @@ Command | Arguments | Result | Description | Implemented
     | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :x:
 `*` | `B<str> A<int>` | `<str>` | Repeats every character in `B` `A` times. | :white_check_mark: 
 
-
-
 ### Functional programming
 
 Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
 `=` | `B<item> A<str>` | `<item>` | Assigns `B` to a variable named `A`. Leaves `A` on the stack. `A` can only be one character long. | :white_check_mark:
-`{` | `A<str>` | `<cmd>` | Converts `A` to a set of commands | :white_check_mark: 
-`}` | `A<cmd>` | | Executes `A` using and manipulating the current stack. | :white_check_mark: 
+`#` | `A<cmd>` | | Executes `A` using and manipulating the current stack. | :white_check_mark: 
 `~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. Every application gets executed with it's own stack which only contains the current character. | :white_check_mark: 
 `%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result on `B`. Same stack behaiviour as in `~`. | :white_check_mark: 
 `?` | `C<str> B<str> A<cmd>` | `<str>` | Same as `%` but only applies `A` with a 50% chance. Same stack behaiviour as in `~`. | :white_check_mark: 
