@@ -6,5 +6,5 @@ An IPOS program can recieve an optional input string which is placed on the stac
 ### Index
 
 * [[Syntax|Syntax]]
-* [[List of all commands|Commands]]
-* [[List of all variables|Variables]]
+* [[Commands|Commands]]
+* [[Variables|Variables]]
