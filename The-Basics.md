@@ -1,9 +1,9 @@
-An IPOS program has 7 different Syntax elements. You can see them in detail [[here|Syntax]]. In short those are:
+An IPOS program has 7 different syntax elements. You can see them in detail [[here|Syntax]]. In short those are:
 * Integer literals
 * String literals
-* One character string literals
+* Single character string literals
 * Command literals
-* One character command literls
+* Single character command literals
 * Commands
 * Variables
 
@@ -17,3 +17,5 @@ The interpreter works as follows:
  * Set the pointer to the character after the processes literal/variable/command.
 4. Repeat step 2 until the end of the program is reached.
 5. Convert all stack contents to strings, concatenate them from bottom to top and print the resulting string.
+
+Continue with [[the stack||The Stack]]!
