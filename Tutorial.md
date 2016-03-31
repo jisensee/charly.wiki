@@ -9,4 +9,4 @@ This tutorial will introduce into all the concepts of IPOS covering all the basi
 * [[Using simple commands|Using simple commands]]
 * [[Functional programming|Functional programming]]
 
-Get started with [[the basics|The Basics]]!
+Get started with [[the basics|The Basics]]
