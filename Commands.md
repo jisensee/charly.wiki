@@ -22,12 +22,17 @@ Command | Arguments | Description | Example
 
 Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
+`A` | `B<str> A<str>` | `<str>` | Splits `B` on `A`, sorts all parts in ascending order and joins the result back on `B`. | :white_check_mark: :
+`a` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. The mapping string is obtained by joining the stack bottom to top. Same stack behaivior as in `~`. If no digit is found in this string, it's length is used as key. The sorted parts get joined back on `B`. | :white_check_mark: :
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
+`D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark: :
+`d` | `C<str> B<str> A<cmd>` | `<str>` | Same as `a` but sorts descending | :white_check_mark: :
 `e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*` get removed before. | :white_check_mark:
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
     | `A<int>` | `<str>` | Joins the top `A` non-Command stack items bottom to top into one string | :x:
+`o` | `A<str>` | `<str>` | Sorts `A` ascending | :white_check_mark: 
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
     | `A<str>` | `<int>` | Converts a String to an Integer, removes every non-digit character in A first. | :x:
 `r` | `A<str>` | `<str>` | Reverses the `A`. | :white_check_mark: 
@@ -35,10 +40,10 @@ Command | Arguments | Result | Description | Implemented
 `s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `B`s from `A`| :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
 `w` | `A<str>` | `<str>` | Removes all newline from `A` | :white_check_mark: 
-`+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :x:
-    | `B<int> A<int>` | `<str`  | Converts `B` and `A` to strings and concatenates them. | :x:
-`-` | `B<str> A<str>` | `<str>` | Removes all characters in `A` from `B`. | :x:
-    | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :x:
+`+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :white_check_mark: :
+    | `B<int> A<int>` | `<str`  | Converts `B` and `A` to strings and concatenates them. | :white_check_mark: :
+`-` | `B<str> A<str>` | `<str>` | Removes all characters in `A` from `B`. | :white_check_mark: :
+    | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :white_check_mark: :
 `*` | `B<str> A<int>` | `<str>` | Repeats every character in `B` `A` times. | :white_check_mark: 
 
 ### Functional programming
@@ -50,7 +55,3 @@ Command | Arguments | Result | Description | Implemented
 `~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. Every application gets executed with it's own stack which only contains the current character at the start. The mapped value is the resulting stack joined form bottom to top. | :white_check_mark: 
 `%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result back on `B`. Same stack behaiviour as in `~`. | :white_check_mark: 
 `?` | `C<str> B<str> A<cmd>` | `<str>` | Same as `%` but only applies `A` with a 50% chance. Same stack behaiviour as in `~`. | :white_check_mark: 
-`A` | `B<str> A<str>` | `<str>` | Splits `B` on `A`, sorts all parts in ascending order and joins the result back on `B`. | :x:
-`a` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. The mapping string is obtained by joining the stack bottom to top. Same stack behaivior as in `~`. If no digit is found in this string, it's length is used as key. The sorted parts get joined back on `B`. | :x:
-`D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :x:
-`d` | `C<str> B<str> A<cmd>` | `<str>` | Same as `a` but sorts descending | :x:
