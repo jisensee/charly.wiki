@@ -1,5 +1,6 @@
 ### Terminology
 `A` refers to the item on top of the stack, `B` to the next one, etc. Every command has a fixed arity but might accept different combinations of types.
+
 ### Types
 IPOS knows the following types:
 * `<str>  -> ` String
@@ -25,6 +26,7 @@ Command | Arguments | Result | Description | Implemented
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
+`C` | `B<str> A<str>` | `<str>...` | Splits `B` on `A` and pushes the resulting substrings to the stack discarding empty substrings. The substrings get pushed to the stack from the bottom to top, so the last substring will be on top of the stack.
 `c` | `B<str> A<str>` | `<int>` | Count the occurences of `A` in `B`. | :x:
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
 `e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*` get removed before. | :white_check_mark:
@@ -34,6 +36,7 @@ Command | Arguments | Result | Description | Implemented
     | `A<int>` | `<str>` | Joins the top `A` non-Command stack items bottom to top into one string | :x:
 `k` | `A<str>` | `<str`> | Swaps the case of every character in `A`. | :white_check_mark: 
 `l` | `A<str>` | `<str`> | Convert `A` to lowercase. | :x: 
+`m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`.Overlapping matches are counted as one match. | :x:
 `o` | `A<str>` | `<str>` | Sorts `A` ascending | :white_check_mark: 
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
     | `A<str>` | `<int>` | Converts a String to an Integer, removes every non-digit character in A first. | :x:
