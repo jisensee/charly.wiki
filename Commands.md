@@ -26,7 +26,7 @@ Command | Arguments | Result | Description | Implemented
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
 `e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*` get removed before. | :white_check_mark:
-`j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. Commands on the stack will be excluded | :x:
+`j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
     | `A<int>` | `<str>` | Joins the top `A` non-Command stack items bottom to top into one string | :x:
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
     | `A<str>` | `<int>` | Converts a String to an Integer, removes every non-digit character in A first. | :x:
