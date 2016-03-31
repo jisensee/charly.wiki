@@ -1,5 +1,3 @@
-# The basics
-
 An IPOS program has 7 different Syntax elements. You can see them in detail [[here|Syntax]]. In short those are:
 * Integer literals
 * String literals
