@@ -51,6 +51,7 @@ Command | Arguments | Result | Description | Implemented
 `u` | `A<str>` | `<str>` | Convert `A` to uppercase. | :white_check_mark:
 `v` | `A<str>` | `<str>` | Takes the last character of `A`. Pushes nothing if `A` is empty. | :white_check_mark:
 `w` | `A<str>` | `<str>` | Removes all newline from `A` | :white_check_mark: 
+`x` | `B<str> A<str>` | `<str>` | Removes all matches of the regex `A` in `B` from `B` | :white_check_mark:
 `y` | `A<str>` | `<str>` | Takes all but the first character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
 `z` | `A<str>` | `<str>` | Takes all but the last character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
 `+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :white_check_mark: 
