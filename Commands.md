@@ -45,7 +45,7 @@ Command | Arguments | Result | Description | Implemented
 `r` | `A<str>` | `<str>` | Reverses the `A`. | :white_check_mark: 
 `s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `B`s from `A`| :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
-`u` | `A<str>` | `<str`> | Convert `A` to uppercase. | :white_check_mark:
+`u` | `A<str>` | `<str>` | Convert `A` to uppercase. | :white_check_mark:
 `v | `A<str>` | `<str>` | Takes the last character of `A`. | :x:
 `w` | `A<str>` | `<str>` | Removes all newline from `A` | :white_check_mark: 
 `y` | `A<str>` | `<str>` | Takes all but the fsirst character of `A`. | :x:
