@@ -30,6 +30,7 @@ Command | Arguments | Result | Description | Implemented
 `c` | `B<str> A<str>` | `<int>` | Count the occurences of `A` in `B`. | :x:
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
 `e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*` get removed before. | :white_check_mark:
+`h` | `A<str>` | `<str>` | Takes the first character of `A`. | :x:
 `i` | `C<str> B<str> A<int>` | `<str>` | Insert `B` into `C` at index `A`. | :x: 
     | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B´th character in `C` | :x:
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
@@ -44,14 +45,19 @@ Command | Arguments | Result | Description | Implemented
 `r` | `A<str>` | `<str>` | Reverses the `A`. | :white_check_mark: 
 `s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `B`s from `A`| :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
-`u` | `A<str>` | `<str`> | Convert `A` to uppercase. | :x: 
+`u` | `A<str>` | `<str`> | Convert `A` to uppercase. | :white_check_mark:
+`v | `A<str>` | `<str>` | Takes the last character of `A`. | :x:
 `w` | `A<str>` | `<str>` | Removes all newline from `A` | :white_check_mark: 
+`y` | `A<str>` | `<str>` | Takes all but the fsirst character of `A`. | :x:
+`z` | `A<str>` | `<str>` | Takes all but the last character of `A`. | :x:
 `+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :white_check_mark: 
     | `B<int> A<int>` | `<str`  | Converts `B` and `A` to strings and concatenates them. | :white_check_mark: 
 `-` | `B<str> A<str>` | `<str>` | Removes all characters in `A` from `B`. | :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :white_check_mark::
 `*` | `B<str> A<int>` | `<str>` | Repeats every character in `B` `A` times. | :white_check_mark: 
 `:` | `C<str> B<int> A<int>` | `<str>` | Slice, C[B : A] in Python. Uses modular indexing. | :white_check_mark: 
+`<` | `B<str> A<int>` | `<str>` | Takes the first `A mod len(B)` charcters from `B`. | :x:
+`>` | `B<str> A<int>` | `<str>` | Takes the last `A mod len(B)` charcters from `B`. | :x:
 
 ### Functional programming
 
