@@ -8,6 +8,7 @@ IPOS (short for _I process only strings_) is a stack-based code-golfing language
  * [[Syntax|Syntax]]
  * [[Variables|Variables]]
  * [[Commands|Commands]]
+ * [[Code page|Code page]]
 * [[Tutorial|Tutorial]]
  * [[The Basics|The Basics]]
  * [[The Stack|The Stack]]
