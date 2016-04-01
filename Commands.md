@@ -8,6 +8,9 @@ IPOS knows the following types:
 * `<cmd>  -> ` Command
 * `<item> -> ` Either string, integer or command
 
+###Disclaimer
+All command binding here are not final yet. The basic commands will probably not get changed, but I will move lesser used commands to non-ASCII characters as soon as I made my mind up about the codepage that I want to use.
+
 ### Stack manipulation
 
 Command | Arguments | Description | Example
@@ -52,7 +55,7 @@ Command | Arguments | Result | Description | Implemented
 `z` | `A<str>` | `<str>` | Takes all but the last character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
 `+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :white_check_mark: 
     | `B<int> A<int>` | `<str`  | Converts `B` and `A` to strings and concatenates them. | :white_check_mark: 
-`-` | `B<str> A<str>` | `<str>` | Removes all characters in `A` from `B`. | :white_check_mark: 
+`-` | `B<str> A<str>` | `<str>` | Removes all matches of the regex `A` in `B` from `B`. | :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :white_check_mark::
 `*` | `B<str> A<int>` | `<str>` | Repeats every character in `B` `A` times. | :white_check_mark: 
 `:` | `C<str> B<int> A<int>` | `<str>` | Slice, C[B : A] in Python. Uses modular indexing. | :white_check_mark: 
