@@ -2,6 +2,7 @@
  * [[Syntax|Syntax]]
  * [[Variables|Variables]]
  * [[Commands|Commands]]
+ * [[Code page|Code page]]
 * [[Tutorial|Tutorial]]
  * [[The Basics|The Basics]]
  * [[The Stack|The Stack]]
