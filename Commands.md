@@ -34,7 +34,7 @@ Command | Arguments | Result | Description | Implemented
 `i` | `C<str> B<str> A<int>` | `<str>` | Insert `B` into `C` at index `A`. | :x: 
     | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B´th character in `C` | :x:
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
-    | `A<int>` | `<str>` | Joins the top `A` non-Command stack items bottom to top into one string | :x:
+    | `A<int>` | `<str>` | Joins the top `A` stack items bottom to top into one string. | :x:
 `k` | `A<str>` | `<str`> | Swaps the case of every character in `A`. | :white_check_mark: 
 `l` | `A<str>` | `<str`> | Convert `A` to lowercase. | :x: 
 `m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`.Overlapping matches are counted as one match. | :x:
