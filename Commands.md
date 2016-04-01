@@ -29,7 +29,7 @@ Command | Arguments | Result | Description | Implemented
 `C` | `B<str> A<str>` | `<str>...` | Splits `B` on `A` and pushes the resulting substrings to the stack discarding empty substrings. The substrings get pushed to the stack from the bottom to top, so the last substring will be on top of the stack. | :x:
 `c` | `B<str> A<str>` | `<int>` | Count the occurences of `A` in `B`. | :x:
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
-`e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*` get removed before. | :white_check_mark:
+`e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*()` get removed before. | :white_check_mark:
 `h` | `A<str>` | `<str>` | Takes the first character of `A`. Pushes nothing if `A` is empty. | :white_check_mark: 
 `i` | `C<str> B<str> A<int>` | `<str>` | Insert `B` into `C` at index `A`. | :x: 
     | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B´th character in `C` | :x:
