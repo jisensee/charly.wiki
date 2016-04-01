@@ -8,6 +8,9 @@ IPOS knows the following types:
 * `<cmd>  -> ` Command
 * `<item> -> ` Either string, integer or command
 
+###Disclaimer
+All command binding here are not final yet. The basic commands will probably not get changed, but I will move lesser used commands to non-ASCII characters as soon as I made my mind up about the codepage that I want to use.
+
 ### Stack manipulation
 
 Command | Arguments | Description | Example
