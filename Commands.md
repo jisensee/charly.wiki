@@ -36,7 +36,7 @@ Command | Arguments | Result | Description | Implemented
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
     | `A<int>` | `<str>` | Joins the top `A` stack items bottom to top into one string. | :x:
 `k` | `A<str>` | `<str`> | Swaps the case of every character in `A`. | :white_check_mark: 
-`l` | `A<str>` | `<str`> | Convert `A` to lowercase. | :x: 
+`l` | `A<str>` | `<str`> | Convert `A` to lowercase. | :white_check_mark: 
 `m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`. Overlapping matches are handled as one match. Uses the Python regex flavour. | :x:
 `o` | `A<str>` | `<str>` | Sorts `A` ascending | :white_check_mark: 
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
