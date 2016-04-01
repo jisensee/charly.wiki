@@ -56,8 +56,8 @@ Command | Arguments | Result | Description | Implemented
     | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :white_check_mark::
 `*` | `B<str> A<int>` | `<str>` | Repeats every character in `B` `A` times. | :white_check_mark: 
 `:` | `C<str> B<int> A<int>` | `<str>` | Slice, C[B : A] in Python. Uses modular indexing. | :white_check_mark: 
-`<` | `B<str> A<int>` | `<str>` | Takes the first `A mod len(B)` charcters from `B`. | :white:check_mark:
-`>` | `B<str> A<int>` | `<str>` | Takes the last `A mod len(B)` charcters from `B`. | :white:check_mark:
+`<` | `B<str> A<int>` | `<str>` | Takes the first `A mod len(B)` charcters from `B`. | :white_check_mark:
+`>` | `B<str> A<int>` | `<str>` | Takes the last `A mod len(B)` charcters from `B`. | :white_check_mark:
 
 ### Functional programming
 
