@@ -7,5 +7,7 @@ Name | Type    | Value | Note
 `E`  | `<str>` |  | Empty string
 `L`  | `<str>` | `abcdefghijklmnopqrstuvwxyz` |
 `N`  | `<str>` | `0123456789` |
+`P`  | `<str>` | `.` |
 `S`  | `<str>` | ` ` | Space
 `T`  | `<int>` | `2` |
+`U`  | `<str>` | `_` |
