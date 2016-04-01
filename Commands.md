@@ -48,7 +48,7 @@ Command | Arguments | Result | Description | Implemented
 `u` | `A<str>` | `<str>` | Convert `A` to uppercase. | :white_check_mark:
 `v` | `A<str>` | `<str>` | Takes the last character of `A`. | :x:
 `w` | `A<str>` | `<str>` | Removes all newline from `A` | :white_check_mark: 
-`y` | `A<str>` | `<str>` | Takes all but the fsirst character of `A`. | :x:
+`y` | `A<str>` | `<str>` | Takes all but the first character of `A`. | :x:
 `z` | `A<str>` | `<str>` | Takes all but the last character of `A`. | :x:
 `+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :white_check_mark: 
     | `B<int> A<int>` | `<str`  | Converts `B` and `A` to strings and concatenates them. | :white_check_mark: 
