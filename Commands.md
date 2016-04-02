@@ -1,5 +1,7 @@
-### Terminology
-`A` refers to the item on top of the stack, `B` to the next one, etc. Every command has a fixed arity but might accept different combinations of types.
+### Notes
+* `A` refers to the item on top of the stack, `B` to the next one, etc. Every command has a fixed arity but might accept different combinations of types.
+* With the exception of `#`, every command-object that gets applied to an item uses it's own stack which is initialized to the value of the item that it gets applied to. At the end of the execution of the command-object this stack gets joined into one string, just like the main stack of the program.
+* All command bindings here are not final yet. The basic commands will probably not get changed, but I will move lesser used commands to non-ASCII characters and use ASCII-characters for the most frequently used functions.
 
 ### Types
 IPOS knows the following types:
@@ -8,31 +10,20 @@ IPOS knows the following types:
 * `<cmd>  -> ` Command
 * `<item> -> ` Either string, integer or command
 
-###Disclaimer
-All command bindings here are not final yet. The basic commands will probably not get changed, but I will move lesser used commands to non-ASCII characters and use ASCII-characters for the most frequently used functions.
-
-### Stack manipulation
-
-Command | Arguments | Description | Example
-:-----: | :-------- | :---------- | :---
-`_` | `A<item>` | Duplicates the top item | `["abc", 23] -> ["abc", 23, 23]`
-`;` | `A<item>` | Discards the top item | `["abc", 23] -> ["abc"]`
-`@` | `C<item> B<item> A<item>` | Pushes the 3rd item to the top and shifts the other two down | `["abc", 23, "def", "ghi"] -> ["abc", "def", "ghi", 23]`
-`/` | `B<item> A<item>` | Swaps the top two items. | `["abc", 23, "def"] -> ["abc", "def", 23]`
-`$` | `A<int>` | Copies the item with the index A to the top of the stack. The item on the bottom has the index 0. Uses modular indexing. | `1$ ["abc", 23] -> ["abc", 23, "abc"]`
-
-###Stack processing
-
 Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
 `A` | `B<str> A<str>` | `<str>` | Splits `B` on `A`, sorts all parts in ascending order and joins the result back on `B`. | :white_check_mark: 
+`a` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. The mapping string is obtained by joining the stack bottom to top. Same stack behaivior as in `~`. If no digit is found in this string, it's length is used as key. The sorted parts get joined back on `B`. | :white_check_mark: 
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
 `C` | `B<str> A<str>` | `<str>...` | Splits `B` on `A` and pushes the resulting substrings to the stack discarding empty substrings. The substrings get pushed to the stack from the bottom to top, so the last substring will be on top of the stack. | :x:
 `c` | `B<str> A<str>` | `<int>` | Count the occurences of `A` in `B`. | :x:
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
+`d` | `C<str> B<str> A<cmd>` | `<str>` | Same as `a` but sorts descending | :white_check_mark:
 `e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*()` get removed before. | :white_check_mark:
+`F` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character of `B` and removes characters that get mapped to an empty string. | :x:
+`f` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every substring, removes substrings which get mapped to an empty string and joins the remaining substring back on `B`. | :x:
 `h` | `A<str>` | `<str>` | Takes the first character of `A`. Pushes nothing if `A` is empty. | :white_check_mark: 
     | `A<int>` | `<int>` | Increments `A`. | :white_check_mark: 
 `i` | `C<str> B<str> A<int>` | `<str>` | Insert `B` into `C` at index `A`. | :x: 
@@ -59,24 +50,18 @@ Command | Arguments | Result | Description | Implemented
 `+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :white_check_mark: 
     | `B<int> A<int>` | `<str`  | Converts `B` and `A` to strings and concatenates them. | :white_check_mark: 
 `-` | `B<str> A<str>` | `<str>` | Removes all characters in `A` from `B`. | :white_check_mark: 
-    | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :white_check_mark::
+    | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :white_check_mark:
 `*` | `B<str> A<int>` | `<str>` | Repeats every character in `B` `A` times. | :white_check_mark: 
 `:` | `C<str> B<int> A<int>` | `<str>` | Slice, C[B : A] in Python. Uses modular indexing. | :white_check_mark: 
 `<` | `B<str> A<int>` | `<str>` | Takes the first `A mod len(B)` charcters from `B`. | :white_check_mark:
 `>` | `B<str> A<int>` | `<str>` | Takes the last `A mod len(B)` charcters from `B`. | :white_check_mark:
-
-### Functional programming
-
-With the exception of `#`, every command-object that gets applied to an item uses it's own stack which is initialized to the value of the item that it gets applied to. At the end of the execution of the command-object this stack gets joined into one string, just like the main stack of the program.
-
-Command | Arguments | Result | Description | Implemented
-:-----: | --------- | ------ | ----------- | :---:
 `=` | `B<item> A<str>` | `<item>` | Assigns `B` to a variable named `A`. Leaves `A` on the stack. `A` can only be one character long. | :white_check_mark:
 `#` | `A<cmd>` | | Executes `A` using and manipulating the current stack. | :white_check_mark: 
 `~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. | :white_check_mark: 
 `%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result back on `B`. | :white_check_mark: 
 `?` | `C<str> B<str> A<cmd>` | `<str>` | Same as `%` but only applies `A` with a 50% chance. | :white_check_mark: 
-`a` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B` and sorts the parts ascending with the key calculated by `A`. `A` maps each part into one string which gets converted into an integer, removing non-digit characters before. The mapping string is obtained by joining the stack bottom to top. Same stack behaivior as in `~`. If no digit is found in this string, it's length is used as key. The sorted parts get joined back on `B`. | :white_check_mark: 
-`d` | `C<str> B<str> A<cmd>` | `<str>` | Same as `a` but sorts descending | :white_check_mark:
-`F` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character of `B` and removes characters that get mapped to an empty string. | :x:
-`f` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every substring, removes substrings which get mapped to an empty string and joins the remaining substring back on `B`. | :x:
+`_` | `A<item>` | | Duplicates the top item | :white_check_mark: 
+`;` | `A<item>` | | Discards the top item | :white_check_mark: 
+`@` | `C<item> B<item> A<item>` | | Pushes the 3rd item to the top and shifts the other two down | :white_check_mark: 
+`/` | `B<item> A<item>` | | Swaps the top two items. |:white_check_mark: 
+`$` | `A<int>` | | Copies the item with the index A to the top of the stack. The item on the bottom has the index 0. Uses modular indexing. | :white_check_mark: 
