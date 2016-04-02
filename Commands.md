@@ -34,7 +34,7 @@ Command | Arguments | Result | Description | Implemented
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
 `e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*()` get removed before. | :white_check_mark:
 `h` | `A<str>` | `<str>` | Takes the first character of `A`. Pushes nothing if `A` is empty. | :white_check_mark: 
-    | `A<int>` | `<int>` | Increments `A`. | :x:
+    | `A<int>` | `<int>` | Increments `A`. | :white_check_mark: 
 `i` | `C<str> B<str> A<int>` | `<str>` | Insert `B` into `C` at index `A`. | :x: 
     | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B´th character in `C` | :x:
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
@@ -51,7 +51,7 @@ Command | Arguments | Result | Description | Implemented
     | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
 `u` | `A<str>` | `<str>` | Convert `A` to uppercase. | :white_check_mark:
 `v` | `A<str>` | `<str>` | Takes the last character of `A`. Pushes nothing if `A` is empty. | :white_check_mark:
-    | `A<int>` | `<int>` | Decrements `B`. | :x:
+    | `A<int>` | `<int>` | Decrements `B`. | :white_check_mark:
 `w` | `A<str>` | `<str>` | Removes all newline from `A` | :white_check_mark: 
 `x` | `B<str> A<str>` | `<str>` | Removes all matches of the regex `A` in `B` from `B` | :white_check_mark:
 `y` | `A<str>` | `<str>` | Takes all but the first character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
