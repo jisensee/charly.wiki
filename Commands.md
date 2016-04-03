@@ -53,8 +53,8 @@ Command | Arguments | Result | Description | Implemented
     | `B<str> A<int>` | `<str>` | Removes every `A`th character from `B`. | :white_check_mark:
 `*` | `B<str> A<int>` | `<str>` | Repeats every character in `B` `A` times. | :white_check_mark: 
 `:` | `C<str> B<int> A<int>` | `<str>` | Slice, C[B : A] in Python. Uses modular indexing. | :white_check_mark: 
-`<` | `B<str> A<int>` | `<str>` | Takes the first `A mod len(B)` charcters from `B`. | :white_check_mark:
-`>` | `B<str> A<int>` | `<str>` | Takes the last `A mod len(B)` charcters from `B`. | :white_check_mark:
+`<` | `B<str> A<int>` | `<str>` | Takes the first `A mod len(B)` charcters from `B`. Pushes nothing if `B` is empty. | :white_check_mark:
+`>` | `B<str> A<int>` | `<str>` | Takes the last `A mod len(B)` charcters from `B`. Pushes nothing if `B` is empty. | :white_check_mark:
 `=` | `B<item> A<str>` | `<item>` | Assigns `B` to a variable named `A`. Leaves `A` on the stack. `A` can only be one character long. | :white_check_mark:
 `#` | `A<cmd>` | | Executes `A` using and manipulating the current stack. | :white_check_mark: 
 `~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. | :white_check_mark: 
