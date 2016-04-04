@@ -38,7 +38,7 @@ Command | Arguments | Result | Description | Implemented
     | `A<str>` | `<int>` | Converts a String to an Integer, removes every non-digit character in A first. | :x:
 `R` | `C<str> B<str> A<str>` | `<str>` | Replaces every occurence of `B` in `C` with `A`. Uses the Python regex flavour. | :white_check_mark:
 `r` | `A<str>` | `<str>` | Reverses the `A`. | :white_check_mark: 
-`s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `B`s from `A`| :white_check_mark: 
+`s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `A`s from `B`| :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
 `u` | `A<str>` | `<str>` | Convert `A` to uppercase. | :white_check_mark:
 `v` | `A<str>` | `<str>` | Takes the last character of `A`. Pushes nothing if `A` is empty. | :white_check_mark:
