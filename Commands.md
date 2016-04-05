@@ -18,7 +18,10 @@ Command | Arguments | Result | Description | Implemented
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
-`C` | `B<str> A<str>` | `<str>...` | Splits `B` on `A` and pushes the resulting substrings to the stack discarding empty substrings. The substrings get pushed to the stack from the bottom to top, so the last substring will be on top of the stack. | :x:
+`C` | `B<str> A<str>` | `<str>...` | Splits `B` on `A` and pushes the resulting substrings to the stack discarding empty substrings. The substrings get pushed to the stack from the bottom to top, so the last substring will be on top of the stack. The other split variants show the same behaivour. | :x:
+    | `B<str> A<int>` | `<str>...` | Split `B` into pieces of length `A`. Last elemelent is shorter if necessary | :x:
+    | `B<int> A<str>` | `<str>...` | Split `A` into `A` pieces of equal length. Last element is shorter if necessary | :x:
+    | `B<str> A<cmd>` | `<str>...` | Split `B` on newlines and apply `A` to every element. | :x:
 `c` | `B<str> A<str>` | `<int>` | Count number non-overlapping of matches of the regex `A` in `B`. | :white_check_mark:
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
 `d` | `C<str> B<str> A<cmd>` | `<str>` | Same as `a` but sorts descending | :white_check_mark:
