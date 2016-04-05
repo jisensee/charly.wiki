@@ -1,7 +1,8 @@
-An IPOS program has 7 different syntax elements. You can see them in detail [[here|Syntax]]. In short those are:
+An IPOS program can use the following syntax elements. You can see them in detail [[here|Syntax]]. In short those are:
 * Integer literals
 * String literals
 * Single character string literals
+* Doublestring literals
 * Command literals
 * Single character command literals
 * Commands
