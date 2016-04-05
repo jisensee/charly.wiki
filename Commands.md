@@ -19,7 +19,7 @@ Command | Arguments | Result | Description | Implemented
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
 `C` | `B<str> A<str>` | `<str>...` | Splits `B` on `A` and pushes the resulting substrings to the stack discarding empty substrings. The substrings get pushed to the stack from the bottom to top, so the last substring will be on top of the stack. | :x:
-`c` | `B<str> A<str>` | `<int>` | Count number non-overlapping of matches of the regex `A` in `B`. | :x:
+`c` | `B<str> A<str>` | `<int>` | Count number non-overlapping of matches of the regex `A` in `B`. | :white_check_mark:
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
 `d` | `C<str> B<str> A<cmd>` | `<str>` | Same as `a` but sorts descending | :white_check_mark:
 `e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*()` get removed before. | :white_check_mark:
@@ -31,8 +31,8 @@ Command | Arguments | Result | Description | Implemented
     | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B´th character in `C` | :x:
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
     | `A<int>` | `<str>` | Joins the top `A` stack items bottom to top into one string. | :x:
-`k` | `A<str>` | `<str`> | Swaps the case of every character in `A`. | :white_check_mark: 
-`l` | `A<str>` | `<str`> | Convert `A` to lowercase. | :white_check_mark: 
+`k` | `A<str>` | `<str>` | Swaps the case of every character in `A`. | :white_check_mark: 
+`l` | `A<str>` | `<str>` | Convert `A` to lowercase. | :white_check_mark: 
 `m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`. Overlapping matches are handled as one match. | :x:
 `o` | `A<str>` | `<str>` | Sorts `A` ascending | :white_check_mark: 
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
@@ -41,6 +41,7 @@ Command | Arguments | Result | Description | Implemented
 `r` | `A<str>` | `<str>` | Reverses the `A`. | :white_check_mark: 
 `s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `A`s from `B`| :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
+`t` | `A<str>` | `<int>` | Length of `A`. | :white_check_mark:
 `u` | `A<str>` | `<str>` | Convert `A` to uppercase. | :white_check_mark:
 `v` | `A<str>` | `<str>` | Takes the last character of `A`. Pushes nothing if `A` is empty. | :white_check_mark:
     | `A<int>` | `<int>` | Decrements `B`. | :white_check_mark:
