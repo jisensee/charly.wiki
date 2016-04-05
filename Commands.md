@@ -33,11 +33,11 @@ Command | Arguments | Result | Description | Implemented
     | `A<int>` | `<str>` | Joins the top `A` stack items bottom to top into one string. | :x:
 `k` | `A<str>` | `<str`> | Swaps the case of every character in `A`. | :white_check_mark: 
 `l` | `A<str>` | `<str`> | Convert `A` to lowercase. | :white_check_mark: 
-`m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`. Overlapping matches are handled as one match. Uses the Python regex flavour. | :x:
+`m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`. Overlapping matches are handled as one match. | :x:
 `o` | `A<str>` | `<str>` | Sorts `A` ascending | :white_check_mark: 
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
     | `A<str>` | `<int>` | Converts a String to an Integer, removes every non-digit character in A first. | :x:
-`R` | `C<str> B<str> A<str>` | `<str>` | Replaces every occurence of `B` in `C` with `A`. Uses the Python regex flavour. | :white_check_mark:
+`R` | `C<str> B<str> A<str>` | `<str>` | Replaces all non-overlapping occurences of `B` in `C` with `A`. | :white_check_mark:
 `r` | `A<str>` | `<str>` | Reverses the `A`. | :white_check_mark: 
 `s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `A`s from `B`| :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
@@ -45,7 +45,7 @@ Command | Arguments | Result | Description | Implemented
 `v` | `A<str>` | `<str>` | Takes the last character of `A`. Pushes nothing if `A` is empty. | :white_check_mark:
     | `A<int>` | `<int>` | Decrements `B`. | :white_check_mark:
 `w` | `A<str>` | `<str>` | Removes all newline from `A` | :white_check_mark: 
-`x` | `B<str> A<str>` | `<str>` | Removes all matches of the regex `A` in `B` from `B` | :white_check_mark:
+`x` | `B<str> A<str>` | `<str>` | Removes all non-overlapping matches of the regex `A` in `B` from `B` | :white_check_mark:
 `y` | `A<str>` | `<str>` | Takes all but the first character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
 `z` | `A<str>` | `<str>` | Takes all but the last character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
 `+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :white_check_mark: 
