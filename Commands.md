@@ -30,8 +30,8 @@ Command | Arguments | Result | Description | Implemented
 `f` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every substring, removes substrings which get mapped to an empty string and joins the remaining substring back on `B`. | :x:
 `h` | `A<str>` | `<str>` | Takes the first character of `A`. Pushes nothing if `A` is empty. | :white_check_mark: 
     | `A<int>` | `<int>` | Increments `A`. | :white_check_mark: 
-`i` | `C<str> B<str> A<int>` | `<str>` | Insert `B` into `C` at index `A`. | :x: 
-    | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B´th character in `C` | :x:
+`i` | `C<str> B<str> A<int>` | `<str>` | Insert `B` into `C` at index `A`. | :white_check_mark: 
+    | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B`th character in `C` | :white_check_mark: 
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :x:
     | `A<int>` | `<str>` | Joins the top `A` stack items bottom to top into one string. | :x:
 `k` | `A<str>` | `<str>` | Swaps the case of every character in `A`. | :white_check_mark: 
