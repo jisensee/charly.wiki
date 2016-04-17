@@ -41,7 +41,7 @@ Command | Arguments | Result | Description | Implemented
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
     | `A<str>` | `<int>` | Converts a String to an Integer, removes every non-digit character in A first. | :x:
 `R` | `C<str> B<str> A<str>` | `<str>` | Replaces all non-overlapping occurences of `B` in `C` with `A`. | :white_check_mark:
-`r` | `A<str>` | `<str>` | Reverses the `A`. | :white_check_mark: 
+`r` | `A<str>` | `<str>` | Reverses `A`. | :white_check_mark: 
 `s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `A`s from `B`| :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
 `t` | `A<str>` | `<int>` | Length of `A`. | :white_check_mark:
