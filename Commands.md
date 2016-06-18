@@ -9,7 +9,8 @@ IPOS knows the following types:
 * `<str>  -> ` String
 * `<int>  -> ` Integer
 * `<cmd>  -> ` Command
-* `<item> -> ` Either string, integer or command
+* `<arr>  -> ` Array
+* `<item> -> ` Either string, integer, array or command
 
 Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
@@ -18,10 +19,10 @@ Command | Arguments | Result | Description | Implemented
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
-`C` | `B<str> A<str>` | `<str>...` | Splits `B` on the matches of the regex `A` and pushes the resulting substrings to the stack discarding empty substrings. The substrings get pushed to the stack from the bottom to top, so the last substring will be on top of the stack. The other split variants show the same behaivour. | :white_check_mark:
-    | `B<str> A<int>` | `<str>...` | Split `B` into pieces of length `A`. Last elemelent is shorter if necessary | :white_check_mark:
-    | `B<int> A<str>` | `<str>...` | Split `A` into `A` pieces of equal length. First elements one longer if necessary | :white_check_mark:
-    | `B<str> A<cmd>` | `<str>...` | Split `B` on newlines and apply `A` to every element. | :white_check_mark:
+`C` | `B<str> A<str>` | `<arr>` | Splits `B` on the matches of the regex `A` and pushes an array of the resulting substring discarding empty ones. T | :x:
+    | `B<str> A<int>` | `<arr>` | Split `B` into pieces of length `A`. Last elemelent is shorter if necessary | :x:
+    | `B<int> A<str>` | `<arr>` | Split `A` into `A` pieces of equal length. First elements one longer if necessary | :x:
+    | `B<str> A<cmd>` | `<arr>` | Split `B` on newlines and apply `A` to every element. | :x:
 `c` | `B<str> A<str>` | `<int>` | Count number non-overlapping of matches of the regex `A` in `B`. | :white_check_mark:
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
 `d` | `C<str> B<str> A<cmd>` | `<str>` | Same as `a` but sorts descending | :white_check_mark:
@@ -34,6 +35,7 @@ Command | Arguments | Result | Description | Implemented
     | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B`th character in `C` | :white_check_mark: 
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :white_check_mark: 
     | `A<int>` | `<str>` | Joins the top `A` stack items bottom to top into one string. | :white_check_mark: 
+    | `A<arr>` | `<str>` | Converts every element in `A` to a string and then join them on `B`. | :x:
 `k` | `A<str>` | `<str>` | Swaps the case of every character in `A`. | :white_check_mark: 
 `l` | `A<str>` | `<str>` | Convert `A` to lowercase. | :white_check_mark: 
 `m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`. Overlapping matches are handled as one match. | :x:
