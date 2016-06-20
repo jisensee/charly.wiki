@@ -10,7 +10,8 @@ IPOS knows the following types:
 * `<int>  -> ` Integer
 * `<cmd>  -> ` Command
 * `<arr>  -> ` Array
-* `<item> -> ` Either string, integer, array or command
+* `<rgx>` -> ` Regex
+* `<itm>  -> ` Item, any of  the ones above
 
 Command | Arguments | Result | Description | Implemented
 :-----: | --------- | ------ | ----------- | :---:
@@ -65,13 +66,13 @@ Command | Arguments | Result | Description | Implemented
 `:` | `C<str> B<int> A<int>` | `<str>` | Slice, C[B : A] in Python. Uses modular indexing. | :white_check_mark: 
 `<` | `B<str> A<int>` | `<str>` | Takes the first `A mod len(B)` charcters from `B`. Pushes nothing if `B` is empty. | :white_check_mark:
 `>` | `B<str> A<int>` | `<str>` | Takes the last `A mod len(B)` charcters from `B`. Pushes nothing if `B` is empty. | :white_check_mark:
-`=` | `B<item> A<str>` | `<item>` | Assigns `B` to a variable named `A`. Leaves `A` on the stack. `A` can only be one character long. | :white_check_mark:
+`=` | `B<itm> A<str>` | `<itm>` | Assigns `B` to a variable named `A`. Leaves `A` on the stack. `A` can only be one character long. | :white_check_mark:
 `#` | `A<cmd>` | | Executes `A` using and manipulating the current stack. | :white_check_mark: 
 `~` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character in `B`. | :white_check_mark: 
 `%` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every part of the result and joins the result back on `B`. | :white_check_mark: 
 `?` | `C<str> B<str> A<cmd>` | `<str>` | Same as `%` but only applies `A` with a 50% chance. | :white_check_mark: 
-`_` | `A<item>` | | Duplicates the top item | :white_check_mark: 
-`;` | `A<item>` | | Discards the top item | :white_check_mark: 
-`@` | `C<item> B<item> A<item>` | | Pushes the 3rd item to the top and shifts the other two down | :white_check_mark: 
-`/` | `B<item> A<item>` | | Swaps the top two items. |:white_check_mark: 
+`_` | `A<itm>` | | Duplicates the top item | :white_check_mark: 
+`;` | `A<itm>` | | Discards the top item | :white_check_mark: 
+`@` | `C<itm> B<itm> A<itm>` | | Pushes the 3rd item to the top and shifts the other two down | :white_check_mark: 
+`/` | `B<itm> A<itm>` | | Swaps the top two items. |:white_check_mark: 
 `$` | `A<int>` | | Copies the item with the index A to the top of the stack. The item on the bottom has the index 0. Uses modular indexing. | :white_check_mark: 
