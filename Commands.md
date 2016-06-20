@@ -28,6 +28,7 @@ Command | Arguments | Result | Description | Implemented
 `d` | `C<str> B<str> A<cmd>` | `<str>` | Same as `a` but sorts descending | :white_check_mark:
 `e` | `A<str>` | `<int>` | Executes the numeric calculations in `A` using Python syntax. Characters that are not in `1234567890+-/*()` get removed before. | :white_check_mark:
 `F` | `B<str> A<cmd>` | `<str>` | Applies `A` to every character of `B` and removes characters that get mapped to an empty string. | :x:
+    | `B<arr> A<cmd>` | `<arr>` | Applies `A` to every element of `B` and remomes elements that get mapped to an empty string. | :x:
 `f` | `C<str> B<str> A<cmd>` | `<str>` | Splits `C` on `B`, applies `A` to every substring, removes substrings which get mapped to an empty string and joins the remaining substring back on `B`. | :x:
 `h` | `A<str>` | `<str>` | Takes the first character of `A`. Pushes nothing if `A` is empty. | :white_check_mark: 
     | `A<int>` | `<int>` | Increments `A`. | :white_check_mark: 
@@ -40,6 +41,7 @@ Command | Arguments | Result | Description | Implemented
 `l` | `A<str>` | `<str>` | Convert `A` to lowercase. | :white_check_mark: 
 `m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`. Overlapping matches are handled as one match. | :x:
 `o` | `A<str>` | `<str>` | Sorts `A` ascending | :white_check_mark: 
+    | `A<arr>` | `<arr>` | Sorts `A` ascending by using the string representation of each element as key. | :x:
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
     | `A<str>` | `<int>` | Converts a String to an Integer, removes every non-digit character in A first. | :x:
 `R` | `C<str> B<str> A<str>` | `<str>` | Replaces all non-overlapping occurences of `B` in `C` with `A`. | :white_check_mark:
