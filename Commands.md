@@ -42,7 +42,7 @@ Command | Arguments | Result | Description | Implemented
 `l` | `A<str>` | `<str>` | Convert `A` to lowercase. | :white_check_mark: 
 `m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`. Overlapping matches are handled as one match. | :x:
 `o` | `A<str>` | `<str>` | Sorts `A` ascending | :white_check_mark: 
-    | `A<arr>` | `<arr>` | Sorts `A` ascending by using the string representation of each element as key. | :x:
+    | `A<arr>` | `<arr>` | Sorts `A` ascending by using the string representation of each element as key. | :white_check_mark:
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
     | `A<str>` | `<int>` | Converts a String to an Integer, removes every non-digit character in A first. | :x:
 `R` | `C<str> B<str> A<str>` | `<str>` | Replaces all non-overlapping occurences of `B` in `C` with `A`. | :white_check_mark:
@@ -58,6 +58,7 @@ Command | Arguments | Result | Description | Implemented
 `x` | `B<str> A<str>` | `<str>` | Removes all non-overlapping matches of the regex `A` in `B` from `B` | :white_check_mark:
 `y` | `A<str>` | `<str>` | Takes all but the first character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
 `z` | `A<str>` | `<str>` | Takes all but the last character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
+`§` | `A<itm>...` | `<arr>` | Wraps the entire stack into an array | :white_check_mark: 
 `+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :white_check_mark: 
     | `B<int> A<int>` | `<str`  | Converts `B` and `A` to strings and concatenates them. | :white_check_mark: 
 `-` | `B<str> A<str>` | `<str>` | Removes all characters in `A` from `B`. | :white_check_mark: 
