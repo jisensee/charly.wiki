@@ -37,6 +37,7 @@ Command | Arguments | Result | Description | Implemented
     | `C<str> B<int> A<str>` | `<str>` | Insert `A` after every `B`th character in `C` | :white_check_mark: 
 `j` | `A<str>` | `<str>` | Joins the stack bottom to top on `A`. | :white_check_mark: 
     | `A<int>` | `<str>` | Joins the top `A` stack items bottom to top into one string. | :white_check_mark: 
+    | `A<arr>` | `<str>` | Converts every element in `A` to a string and joins them into one string. | :white_check_mark: 
 `k` | `A<str>` | `<str>` | Swaps the case of every character in `A`. | :white_check_mark: 
 `l` | `A<str>` | `<str>` | Convert `A` to lowercase. | :white_check_mark: 
 `m` | `C<str> B<str> A<str>` | `<str>` | Joins all matches of the regex `B` in `C` on `A`. Overlapping matches are handled as one match. | :x:
