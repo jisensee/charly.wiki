@@ -23,7 +23,7 @@ Command | Arguments | Result | Description | Implemented
 `C` | `B<str> A<rgx>` | `<arr>` | Splits `B` on the matches of `A` and pushes an array of the resulting substrings discarding empty ones. T | :white_check_mark:
     | `B<str> A<str>` | `<arr>` | Splits `B` on `A` and pushes an array of the resulting substrings discarding empty ones. T | :white_check_mark:
     | `B<str> A<int>` | `<arr>` | Split `B` into pieces of length `A`. Last elemelent is shorter if necessary | :white_check_mark:
-    | `B<int> A<str>` | `<arr>` | Split `A` into `A` pieces of equal length. First elements one longer if necessary | :white_check_mark:
+    | `B<int> A<str>` | `<arr>` | Split `A` into `B` pieces of equal length. First elements one longer if necessary | :white_check_mark:
     | `B<str> A<cmd>` | `<arr>` | Split `B` on newlines and apply `A` to every element. | :white_check_mark:
 `c` | `B<str> A<str>` | `<int>` | Count number non-overlapping of matches of the regex `A` in `B`. | :white_check_mark:
 `D` | `B<str> A<str>` | `<str>` | Same as `A` but sorts descending | :white_check_mark:
