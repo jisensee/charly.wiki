@@ -10,7 +10,7 @@ IPOS knows the following types:
 * `<int>  -> ` Integer
 * `<cmd>  -> ` Command
 * `<arr>  -> ` Array
-* `<rgx>` -> ` Regex
+* `<rgx>  -> ` Regex
 * `<itm>  -> ` Item, any of  the ones above
 
 Command | Arguments | Result | Description | Implemented
@@ -46,6 +46,7 @@ Command | Arguments | Result | Description | Implemented
 `p` | `A<int>` | `<str>` | Converts an Integer to a String. | :x:
     | `A<str>` | `<int>` | Converts a String to an Integer, removes every non-digit character in A first. | :x:
 `R` | `C<str> B<str> A<str>` | `<str>` | Replaces all non-overlapping occurences of `B` in `C` with `A`. | :white_check_mark:
+    | `C<str> B<rgx> A<rgx>` | `<str>` | Same as with `<str>` as `A` and `B` but uses regex matching | :x:
 `r` | `A<str>` | `<str>` | Reverses `A`. | :white_check_mark: 
 `s` | `B<str> A<str>` | `<str>` | Strips leading and trailing `A`s from `B`| :white_check_mark: 
     | `B<str> A<int>` | `<str>` | Strips `A` leading and trailing characters from `B` | :white_check_mark: 
