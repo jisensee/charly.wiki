@@ -59,6 +59,7 @@ Command | Arguments | Result | Description | Implemented
 `x` | `B<str> A<str>` | `<str>` | Removes all non-overlapping matches of the regex `A` in `B` from `B` | :white_check_mark:
 `y` | `A<str>` | `<str>` | Takes all but the first character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
 `z` | `A<str>` | `<str>` | Takes all but the last character of `A`. Pushes nothing if `A` has only one character. | :white_check_mark:
+`ß` | `A<arr>` | `<itm>...` | Pushed every element of the array to the stack. The first element of the array will be on the bottom. | :white_check_mark: 
 `§` | `A<itm>...` | `<arr>` | Wraps the entire stack into an array | :white_check_mark: 
 `+` | `B<str> A<str>` | `<str>` | Concatenates `B` and `A`. | :white_check_mark: 
     | `B<int> A<int>` | `<str`  | Converts `B` and `A` to strings and concatenates them. | :white_check_mark: 
