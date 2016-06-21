@@ -20,7 +20,8 @@ Command | Arguments | Result | Description | Implemented
 `b` | `B<int> A<int>` | `<str>` | Convert `A` to base `B`. | :x:
     | `B<str> A<int>` | `<int>` | Convert `B` to decimal from base `A` | :x:
     | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | :x:
-`C` | `B<str> A<str>` | `<arr>` | Splits `B` on the matches of the regex `A` and pushes an array of the resulting substring discarding empty ones. T | :white_check_mark:
+`C` | `B<str> A<rgx>` | `<arr>` | Splits `B` on the matches of `A` and pushes an array of the resulting substrings discarding empty ones. T | :white_check_mark:
+    | `B<str> A<str>` | `<arr>` | Splits `B` on `A` and pushes an array of the resulting substrings discarding empty ones. T | :white_check_mark:
     | `B<str> A<int>` | `<arr>` | Split `B` into pieces of length `A`. Last elemelent is shorter if necessary | :white_check_mark:
     | `B<int> A<str>` | `<arr>` | Split `A` into `A` pieces of equal length. First elements one longer if necessary | :white_check_mark:
     | `B<str> A<cmd>` | `<arr>` | Split `B` on newlines and apply `A` to every element. | :white_check_mark:
