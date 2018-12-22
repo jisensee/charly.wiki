@@ -22,7 +22,7 @@ Command | Arguments | Result | Description | Implemented
 |    | `B<str> A<str>` | `<int>` | Convert `B` to decimal from base `A` while `A` gets parsed to an Integer, using the same process as in `p`. | ❌ 
 | `C` | `B<str> A<rgx>` | `<lst>` | Splits `B` on the matches of `A` and pushes an array of the resulting substrings discarding empty ones. T | ❌ 
 |  | `B<str> A<str>` | `<lst>` | Splits `B` on `A` and pushes an array of the resulting substrings discarding empty ones. | ❌ 
-| T  | `B<str> A<int>` | `<lst>` | Split `B` into pieces of length `A`. Last elemelent is shorter if necessary | ❌ 
+|    | `B<str> A<int>` | `<lst>` | Split `B` into pieces of length `A`. Last elemelent is shorter if necessary | ❌ 
 |    | `B<int> A<str>` | `<lst>` | Split `A` into `B` pieces of equal length. First elements one longer if necessary | ❌ 
 |    | `B<str> A<cmd>` | `<lst>` | Split `B` on newlines and apply `A` to every element. | ❌ 
 | `c` | `B<str> A<str>` | `<int>` | Count number non-overlapping of matches of the regex `A` in `B`. | ❌ 
