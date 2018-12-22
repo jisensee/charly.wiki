@@ -2,7 +2,7 @@
 
 This documentation is meant to be a quick reference. To learn the language check out the [[Tutorial|Tutorial]].
 
-###Index
+### Index
 
 * [[Syntax|Syntax]]
 * [[Variables|Variables]]
