@@ -18,6 +18,9 @@ Wrapped in curly braces `{...}`. A Command literal can be executed using the `#`
 **Single character command literals**  
 Started with an exclamation mark `!`. Only the following character gets pushed as a command literal.
 
+**Lists**  
+Wrapped in square brackets `[..., ...]`. The content of the list must only be other valid literals, nesting lists is allowed. The elements are separated by commas. When converted to a string, all elements of the list are first converted to a string and then joined together without a separator.
+
 **Variables**  
 Charly has a set of predefined variables which can pushed to the stack by just writing them. A list of all variables is available [[here|Variables]]. New variables can be assigned by using the `=` command followed by the variable name. The top item of the stack is then assigned to that name. This item is **not** removed from the stack. Variable names can only be one character long and overwrite their previous meaning.
 
